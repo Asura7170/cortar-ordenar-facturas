@@ -16,7 +16,7 @@
     "fix": "ultracite fix"
   },
   "dependencies": {
-    "docx": "9.16.0",
+    "docx": "9.16.2",
     "onnxruntime-web": "1.31.1",
     "pdfjs-dist": "^6.5.438"
   },
