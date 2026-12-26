@@ -184,8 +184,8 @@ importers:
   .:
     dependencies:
       docx:
-        specifier: 9.17.0
-        version: 9.17.0
+        specifier: 9.19.0
+        version: 9.19.0
       onnxruntime-web:
         specifier: 1.31.1
         version: 1.31.1
@@ -1330,8 +1330,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  docx@9.17.0:
-    resolution: {integrity: sha512-6gA5h8NpwIShFgnCafdDkAgK6/emB1lszoo0UhvrPawyFl74hHPRz/680PjXhPbo0FAVBeAe/FVUII2xVml1/g==}
+  docx@9.19.0:
+    resolution: {integrity: sha512-tv1RhWPobDAlXqEM+zM1d1APfp30Z43q861EWkUsCdaB1nnfL03aRO4k4oDeFsoCVYTutL9KsQhdOzj/P0obYg==}
     engines: {node: '>=16'}
 
   dom-accessibility-api@0.5.16:
@@ -2714,7 +2714,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  docx@9.17.0:
+  docx@9.19.0:
     dependencies:
       '@types/node': 26.6.3
       fflate: 0.8.3
